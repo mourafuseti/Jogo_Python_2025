@@ -1,0 +1,22 @@
+meu_jogo/
+│
+├── jogo.py
+├── images/
+│   ├── iniciar_jogo.png
+│   ├── som_on.png
+│   ├── som_off.png
+│   ├── homem_parado.png
+│   ├── homem_andando_1.png
+│   ├── homem_andando_2.png
+│   ├── objeto1_fase1.png
+│   ├── objeto2_fase1.png
+│   ├── objeto1_fase2.png
+│   ├── objeto2_fase2.png
+│   ├── fundo_fase1.png
+│   ├── fundo_fase2.png
+├── sounds/
+│   ├── ambiente.wav
+│   ├── andar.wav
+│   ├── pular.wav
+│   ├── morrer.wav
+│   ├── vitoria.wav
